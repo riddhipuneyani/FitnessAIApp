@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primary">#6750A4</color>
+    <string name="app_name">FitnessAIApp</string>
+    <string name="camera_screen_title">CameraActivity</string>
+    <string name="email_hint">Email</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_no_account_found">No account found. Please signup first.</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="feedback_good_posture">Good posture</string>
+    <string name="feedback_stand_straight">Stand straight</string>
+    <string name="login_button">Login</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="name_hint">Name</string>
+    <string name="password_hint">Password</string>
+    <string name="pose_feedback">Detecting posture...</string>
+    <string name="signup_button">Signup</string>
+    <string name="signup_link_text">Don\'t have an account? Signup</string>
+    <string name="signup_success">Signup successful. Please login.</string>
+    <string name="signup_title">Create Account</string>
+    <style name="Theme.FitnessAIApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+    </style>
+</resources>
