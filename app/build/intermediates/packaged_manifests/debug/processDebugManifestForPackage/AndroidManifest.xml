@@ -8,6 +8,7 @@
         android:minSdkVersion="24"
         android:targetSdkVersion="34" />
 
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.CAMERA" />
 
     <uses-feature
@@ -16,7 +17,6 @@
 
     <!-- For remote config -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
@@ -34,15 +34,14 @@
         android:extractNativeLibs="false"
         android:icon="@android:drawable/ic_menu_camera"
         android:label="@string/app_name"
+        android:networkSecurityConfig="@layout/network_security_config"
         android:roundIcon="@android:drawable/ic_menu_camera"
         android:supportsRtl="true"
         android:testOnly="true"
-        android:theme="@style/Theme.FitnessAIApp" >
+        android:theme="@style/Theme.FitnessAIApp"
+        android:usesCleartextTraffic="true" >
         <activity
             android:name="com.example.fitnessaiapp.SignupActivity"
-            android:exported="false" />
-        <activity
-            android:name="com.example.fitnessaiapp.CameraActivity"
             android:exported="false" />
         <activity
             android:name="com.example.fitnessaiapp.LoginActivity"
@@ -53,6 +52,24 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name="com.example.fitnessaiapp.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.fitnessaiapp.HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.fitnessaiapp.CameraActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.fitnessaiapp.RoutineConfigActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.fitnessaiapp.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.fitnessaiapp.SessionDetailsActivity"
+            android:exported="false" />
 
         <service
             android:name="androidx.camera.core.impl.MetadataHolderService"
@@ -222,6 +239,14 @@
                 <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
             </intent-filter>
         </receiver>
+
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+
         <receiver
             android:name="androidx.profileinstaller.ProfileInstallReceiver"
             android:directBootAware="false"

@@ -1,9 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:ns1="http://schemas.android.com/tools">
-    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="chart_blue">#2196F3</color>
+    <color name="chart_green">#4CAF50</color>
+    <color name="error_red">#F44336</color>
+    <color name="md_theme_dark_background">#121212</color>
+    <color name="md_theme_dark_card">#1E1E1E</color>
+    <color name="md_theme_dark_onBackground">#E1E1E1</color>
+    <color name="md_theme_dark_onCard">#E1E1E1</color>
+    <color name="md_theme_dark_onPrimary">#121212</color>
+    <color name="md_theme_dark_onSecondary">#121212</color>
+    <color name="md_theme_dark_onSurface">#E1E1E1</color>
+    <color name="md_theme_dark_outline">#424242</color>
+    <color name="md_theme_dark_primary">#90CAF9</color>
+    <color name="md_theme_dark_secondary">#81C784</color>
+    <color name="md_theme_dark_surface">#1E1E1E</color>
+    <color name="md_theme_light_background">#F5F5F5</color>
+    <color name="md_theme_light_card">#FFFFFF</color>
     <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_onCard">#1C1B1F</color>
     <color name="md_theme_light_onPrimary">#FFFFFF</color>
-    <color name="md_theme_light_primary">#6750A4</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1C1B1F</color>
+    <color name="md_theme_light_outline">#E0E0E0</color>
+    <color name="md_theme_light_primary">#2196F3</color>
+    <color name="md_theme_light_secondary">#4CAF50</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
     <string name="app_name">FitnessAIApp</string>
     <string name="camera_screen_title">CameraActivity</string>
     <string name="email_hint">Email</string>
@@ -12,22 +35,72 @@
     <string name="error_name_required">Name is required</string>
     <string name="error_no_account_found">No account found. Please signup first.</string>
     <string name="error_password_required">Password is required</string>
-    <string name="feedback_good_posture">Good posture</string>
-    <string name="feedback_stand_straight">Stand straight</string>
+    <string name="exercise_arms_raised">Detected: Arms raised / overhead</string>
+    <string name="exercise_curl">Detected: Arm curl position</string>
+    <string name="exercise_detecting">Detecting exercise…</string>
+    <string name="exercise_no_pose">Step into frame</string>
+    <string name="exercise_squat">Detected: Squat</string>
+    <string name="exercise_unknown">No clear exercise — adjust position</string>
+    <string name="feedback_good_posture">Maintain this posture</string>
+    <string name="feedback_stand_straight">Align your shoulders with your hips</string>
+    <string name="form_score_line">Form Score: %1$d</string>
+    <string name="form_score_waiting">Form Score: —</string>
+    <string name="home_check_posture">Check Posture</string>
+    <string name="home_count_reps">Count Reps</string>
+    <string name="home_detect_exercise">Detect Exercise</string>
+    <string name="home_title">What would you like to do?</string>
     <string name="login_button">Login</string>
     <string name="login_title">Welcome Back</string>
     <string name="name_hint">Name</string>
     <string name="password_hint">Password</string>
     <string name="pose_feedback">Detecting posture...</string>
+    <string name="quality_average">Average</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_line">Quality: %1$s</string>
+    <string name="quality_poor">Poor</string>
+    <string name="quality_waiting">Quality: —</string>
+    <string name="reps_count">Reps: %1$d</string>
+    <string name="reps_initial">Reps: 0 — squat up and down</string>
+    <string name="reps_need_pose">Reps: %1$d — step into frame</string>
     <string name="signup_button">Signup</string>
     <string name="signup_link_text">Don\'t have an account? Signup</string>
-    <string name="signup_success">Signup successful. Please login.</string>
+    <string name="signup_success">Account created successfully!</string>
     <string name="signup_title">Create Account</string>
+    <style name="ShapeAppearance.FitnessAIApp.LargeComponent" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.FitnessAIApp.MediumComponent" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.FitnessAIApp.SmallComponent" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
     <style name="Theme.FitnessAIApp" parent="Theme.Material3.DayNight.NoActionBar">
+        
         <item name="colorPrimary">@color/md_theme_light_primary</item>
         <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="colorSecondary">@color/md_theme_light_secondary</item>
+        <item name="colorOnSecondary">@color/md_theme_light_onSecondary</item>
+        
+        
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        <item name="colorSurface">@color/md_theme_light_surface</item>
+        <item name="colorOnSurface">@color/md_theme_light_onSurface</item>
+        <item name="colorOnBackground">@color/md_theme_light_onBackground</item>
+        
+        
+        <item name="cardBackgroundColor">@color/md_theme_light_card</item>
+        
+        
         <item name="android:statusBarColor">?attr/colorSurface</item>
         <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
-        <item name="android:colorBackground">@color/md_theme_light_background</item>
+        
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.FitnessAIApp.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.FitnessAIApp.MediumComponent</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.FitnessAIApp.LargeComponent</item>
     </style>
 </resources>

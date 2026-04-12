@@ -47,4 +47,12 @@ dependencies {
     // ML Kit Pose Detection (already added, kept for clarity)
     implementation 'com.google.mlkit:pose-detection:18.0.0-beta3'
     implementation 'com.google.mlkit:pose-detection-accurate:18.0.0-beta3'
+
+    // Navigation and Fragments
+    implementation 'androidx.navigation:navigation-fragment:2.7.7'
+    implementation 'androidx.navigation:navigation-ui:2.7.7'
+    implementation 'androidx.fragment:fragment:1.7.1'
+
+    // MPAndroidChart for graphs
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
 }

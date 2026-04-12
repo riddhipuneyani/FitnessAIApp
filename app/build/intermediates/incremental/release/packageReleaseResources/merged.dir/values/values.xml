@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="md_theme_light_background">#FFFBFE</color>
+    <color name="md_theme_light_onBackground">#1C1B1F</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primary">#6750A4</color>
+    <string name="app_name">FitnessAIApp</string>
+    <string name="camera_screen_title">CameraActivity</string>
+    <string name="email_hint">Email</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_name_required">Name is required</string>
+    <string name="error_no_account_found">No account found. Please signup first.</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="exercise_arms_raised">Detected: Arms raised / overhead</string>
+    <string name="exercise_curl">Detected: Arm curl position</string>
+    <string name="exercise_detecting">Detecting exercise…</string>
+    <string name="exercise_no_pose">Step into frame</string>
+    <string name="exercise_squat">Detected: Squat</string>
+    <string name="exercise_unknown">No clear exercise — adjust position</string>
+    <string name="feedback_good_posture">Maintain this posture</string>
+    <string name="feedback_stand_straight">Align your shoulders with your hips</string>
+    <string name="form_score_line">Form Score: %1$d</string>
+    <string name="form_score_waiting">Form Score: —</string>
+    <string name="home_check_posture">Check Posture</string>
+    <string name="home_count_reps">Count Reps</string>
+    <string name="home_detect_exercise">Detect Exercise</string>
+    <string name="home_title">What would you like to do?</string>
+    <string name="login_button">Login</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="name_hint">Name</string>
+    <string name="password_hint">Password</string>
+    <string name="pose_feedback">Detecting posture...</string>
+    <string name="quality_average">Average</string>
+    <string name="quality_good">Good</string>
+    <string name="quality_line">Quality: %1$s</string>
+    <string name="quality_poor">Poor</string>
+    <string name="quality_waiting">Quality: —</string>
+    <string name="reps_count">Reps: %1$d</string>
+    <string name="reps_initial">Reps: 0 — squat up and down</string>
+    <string name="reps_need_pose">Reps: %1$d — step into frame</string>
+    <string name="signup_button">Signup</string>
+    <string name="signup_link_text">Don\'t have an account? Signup</string>
+    <string name="signup_success">Signup successful. Please login.</string>
+    <string name="signup_title">Create Account</string>
+    <style name="Theme.FitnessAIApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorOnPrimary">@color/md_theme_light_onPrimary</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar" ns1:targetApi="m">true</item>
+        <item name="android:colorBackground">@color/md_theme_light_background</item>
+    </style>
+</resources>

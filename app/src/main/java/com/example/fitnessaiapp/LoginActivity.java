@@ -17,14 +17,25 @@ public class LoginActivity extends AppCompatActivity {
     private static final String PREFS_NAME = "auth_prefs";
     private static final String KEY_EMAIL = "email";
     private static final String KEY_PASSWORD = "password";
+    private static final String KEY_NAME = "name";
 
     private TextInputEditText emailInput;
     private TextInputEditText passwordInput;
+    private SessionManager sessionManager;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_login);
+
+        sessionManager = new SessionManager(this);
+        
+        // Check if user is already logged in
+        if (sessionManager.isLoggedIn()) {
+            startActivity(new Intent(LoginActivity.this, MainActivity.class));
+            finish();
+            return;
+        }
 
         emailInput = findViewById(R.id.inputEmail);
         passwordInput = findViewById(R.id.inputPassword);
@@ -56,6 +67,7 @@ public class LoginActivity extends AppCompatActivity {
         SharedPreferences preferences = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
         String savedEmail = preferences.getString(KEY_EMAIL, "");
         String savedPassword = preferences.getString(KEY_PASSWORD, "");
+        String savedName = preferences.getString(KEY_NAME, "");
 
         if (TextUtils.isEmpty(savedEmail) || TextUtils.isEmpty(savedPassword)) {
             Toast.makeText(this, getString(R.string.error_no_account_found), Toast.LENGTH_SHORT).show();
@@ -63,8 +75,13 @@ public class LoginActivity extends AppCompatActivity {
         }
 
         if (email.equals(savedEmail) && password.equals(savedPassword)) {
-            Intent intent = new Intent(this, CameraActivity.class);
+            // Create login session
+            sessionManager.createLoginSession(email, savedName);
+            
+            // Navigate to MainActivity
+            Intent intent = new Intent(this, MainActivity.class);
             startActivity(intent);
+            finish();
         } else {
             passwordInput.setError(getString(R.string.error_invalid_credentials));
         }

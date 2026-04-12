@@ -1,5 +1,6 @@
 package com.example.fitnessaiapp;
 
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.text.TextUtils;
@@ -20,11 +21,14 @@ public class SignupActivity extends AppCompatActivity {
     private TextInputEditText nameInput;
     private TextInputEditText emailInput;
     private TextInputEditText passwordInput;
+    private SessionManager sessionManager;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_signup);
+
+        sessionManager = new SessionManager(this);
 
         nameInput = findViewById(R.id.inputName);
         emailInput = findViewById(R.id.inputSignupEmail);
@@ -58,6 +62,7 @@ public class SignupActivity extends AppCompatActivity {
         emailInput.setError(null);
         passwordInput.setError(null);
 
+        // Save user credentials
         SharedPreferences preferences = getSharedPreferences(PREFS_NAME, MODE_PRIVATE);
         preferences.edit()
                 .putString(KEY_NAME, name)
@@ -65,7 +70,14 @@ public class SignupActivity extends AppCompatActivity {
                 .putString(KEY_PASSWORD, password)
                 .apply();
 
+        // Create login session
+        sessionManager.createLoginSession(email, name);
+
         Toast.makeText(this, getString(R.string.signup_success), Toast.LENGTH_SHORT).show();
+        
+        // Navigate to MainActivity
+        Intent intent = new Intent(this, MainActivity.class);
+        startActivity(intent);
         finish();
     }
 }

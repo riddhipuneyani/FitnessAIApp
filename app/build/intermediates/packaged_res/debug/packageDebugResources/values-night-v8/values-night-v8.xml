@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="md_theme_light_background">#121212</color>
+    <color name="md_theme_light_card">#1E1E1E</color>
+    <color name="md_theme_light_onBackground">#E1E1E1</color>
+    <color name="md_theme_light_onCard">#E1E1E1</color>
+    <color name="md_theme_light_onPrimary">#121212</color>
+    <color name="md_theme_light_onSecondary">#121212</color>
+    <color name="md_theme_light_onSurface">#E1E1E1</color>
+    <color name="md_theme_light_outline">#424242</color>
+    <color name="md_theme_light_primary">#90CAF9</color>
+    <color name="md_theme_light_secondary">#81C784</color>
+    <color name="md_theme_light_surface">#1E1E1E</color>
     <style name="Theme.FitnessAIApp" parent="Theme.Material3.DayNight.NoActionBar"/>
 </resources>

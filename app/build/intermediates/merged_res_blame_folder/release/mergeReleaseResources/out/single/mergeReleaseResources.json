@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_fragment_home.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_activity_main.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/menu_bottom_navigation_menu.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/menu/bottom_navigation_menu.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_fragment_workout.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/fragment_workout.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_activity_home.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_activity_signup.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_activity_camera.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/activity_camera.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_fragment_analytics.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/fragment_analytics.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_network_security_config.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/network_security_config.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_fragment_smart_assist.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/fragment_smart_assist.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_activity_login.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.fitnessaiapp-release-54:/layout_activity_routine_config.xml.flat",
+        "source": "com.example.fitnessaiapp-main-55:/layout/activity_routine_config.xml"
+    }
+]
